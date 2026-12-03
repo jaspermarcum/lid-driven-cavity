@@ -1,0 +1,75 @@
+[PARAMETERS]
+xmin = 0
+xmax = 1
+
+ymin = 0
+ymax = 1
+
+NX = 32
+NY = 32
+NZ = 2
+
+zmin = 0
+zmax = 0.0625
+
+nghost = 1
+
+time_max = 20
+CFL = 0.5
+output_time_interval = 2
+
+Re = 10
+
+
+XBC = NOSLIP
+YBC = NOSLIP
+ZBC = PERIODIC
+
+lsolver = SOR
+
+out_dir = None
+out_name = None
+
+dt = None
+
+[SOR_PARAMETERS]
+omega = 1.8
+MAX_ITER = 1e5
+RTOL = 1e-6
+ATOL = 1e-8
+
+[CG_PARAMETERS]
+MAX_ITER = 1e3
+RTOL = 1e-6
+preconditioner = None
+
+
+[WALL_NORTH]
+u = 1.0
+v = 0.0
+w = 0.0
+
+[WALL_SOUTH]
+u = 0.0
+v = 0.0
+w = 0.0
+
+[WALL_EAST]
+u = 0.0
+v = 0.0
+w = 0.0
+
+[WALL_WEST]
+u = 0.0
+v = 0.0
+w = 0.0
+
+[WALL_FRONT]
+u = 0.0
+v = 0.0
+w = 0.0
+
+[WALL_BACK]
+u = 0.0
+v = 0.0
+w = 0.0
